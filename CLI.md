@@ -21,6 +21,7 @@ $ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema
 $ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...> -p <enriched-schema-prefix>
 ```
 
+`-d <dataset-uri>` is required in all cases and states a URI that relates to the tested dataset. It could be `http://dbpedia.org' for the DBpedia SPARQL endpoint or again the same for the DBpedia dumps. RDFUnit uses the dataset URI to associate manual test cases specific for this dataset.
 
 
 ### Available options
