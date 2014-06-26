@@ -1,1 +1,30 @@
 # RDFUnit Command Line Interface
+
+### Download & build RDFUnit
+```console
+$ git clone https://github.com/AKSW/RDFUnit.git
+$ cd RDFUnit/
+$ mvn clean install
+```
+### Basic usage
+```console
+# Simple call (Dereferencing or local file)
+$ bin/rdfunit -d <dataset-uri> -s <schema1,schema2,schema3,...>
+
+# Simple call (Dereferencing when you want to keep the manual tests for a dataset)
+$ bin/rdfunit -d <dataset-uri> -U <source-URI> -s <schema1,schema2,schema3,...>
+
+# Simple call (SPARQL)
+$ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...>
+
+# with use of enriched ontnology
+$ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...> -p <enriched-schema-prefix>
+```
+
+
+
+### Available options
+```console
+# argument help
+$ bin/rdfunit -h
+```
