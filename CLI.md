@@ -16,9 +16,6 @@ $ bin/rdfunit -d <dataset-uri> -u <source-URI> -s <schema1,schema2,schema3,...>
 
 # Simple call (SPARQL)
 $ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...>
-
-# with use of enriched ontnology
-$ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...> -p <enriched-schema-prefix>
 ```
 
 `-d <dataset-uri>` e.g.  http://dbpedia.org, http://example.com/data.ttl, /home/datasets/data.ttl <br/>
@@ -34,17 +31,29 @@ when we want to test a dataset directly we can use the `bin/rdfunit -d <dataset-
 
 `-e <endpoint>  -g <graph1,graph2,...>` e.g. -e http://dbpedia.org/sparql -g http://dbpedia.org<br/>
 You can run RDFUnit directly on a SPARQL endpoint by defining the `-e` and (optionally) the `-g` parameters.
-
-**Note** by default RDFUnit does the following:
+**Note** by default RDFUnit does the following (all these values can be overridden from the command line options):
 * We have a local H2 cache that stores the results and is located in `rdfunit-validate/cache/sparql/*`. The cache has a default TTL 1 week
 * We do automatic pagination for retrieving big results. The default value is 800.
 * We have a 5 seconds delay between queries to keep public endpoint load low.
 * We have a limit of 800 results per query.
 
-**All these values can be overridden from the command line options. (run `bin/rdfunit -h` for the available options
-
 ### Available options
 ```console
 # argument help
 $ bin/rdfunit -h
+```
+
+### Schema enrichment
+The enrichment of the schema is not necessary per se, but may lead to better results in cases where the schema/ontology of the considered dataset is in some sense light-weight, meaning that there are only a few constraints that can be used for automatic pattern instantiation.
+
+Since the enrichment is performed by an external tool (the [DL-Learner](http://dl-learner.org/Projects/DLLearner)) we refer to the [project site](http://dl-learner.org/wiki/SVNRun) for further details how to run it.
+
+An example for the enrichment of the [DBpedia](http://dbpedia.org) dataset could be
+```console
+user@host interfaces $ mvn exec:java -e -Dexec.mainClass="org.dllearner.cli.Enrichment" -Dexec.args="-e http://dbpedia.org/sparql -g http://dbpedia.org -f rdf/xml -o enrichment_dbpediaorg.xml -s enrichment_dbpediaorg.owl -l -1 -t 0.9"
+```
+RDFUnit can load enriched schema test cases using the `-p` parameter
+```console
+# with use of enriched ontnology
+$ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...> -p <enriched-schema-prefix>
 ```
