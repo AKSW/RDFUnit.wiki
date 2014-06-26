@@ -22,7 +22,7 @@ $ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema
 ```
 
 `-d <dataset-uri>`<br/>
-is required in all cases and states a URI that relates to the tested dataset. It could be `http://dbpedia.org' for the DBpedia SPARQL endpoint or again the same for the DBpedia dumps. RDFUnit uses the dataset URI to associate manual test cases specific for a dataset.
+is required in all cases and states a URI that relates to the tested dataset. It could be `http://dbpedia.org` for the DBpedia SPARQL endpoint or again the same for the DBpedia dumps. RDFUnit uses the dataset URI to associate manual test cases specific for a dataset.
 If no endpoint or `-u` option is given, RDFUnit assumes that the dataset uri is to be tested and tries to test it directly. **Note** that this can also be a local file e.f. `/home/rdf/data.ttl`
 
 `-s < schema1,schema2,schema3,...> `<br/>
@@ -31,6 +31,17 @@ the entries retrieved from LOV.
 
 `-u <source-URI>`<br/>
 when we want to test a dataset directly we can use the `bin/rdfunit -d <dataset-uri> -s <schemas>` option. However, when we have associated manual test cases for a dataset uri and the actual url is different or the dump is downloaded locally, `-u` overrides defines the actual location and `-d` is used for loading any associated manual test cases.
+
+`-e <endpoint>  -g <graph1,graph2,...>`<br/>
+You can run RDFUnit directly on a SPARQL endpoint by defining the `-e` and (optionally) the `-g` parameters.
+
+**Note** by default RDFUnit does the following:
+* We have a local H2 cache that stores the results and is located in `rdfunit-validate/cache/sparql/*`. The cache has a default TTL 1 week
+* We do automatic pagination for retrieving big results. The default value is 800.
+* We have a 5 seconds delay between queries to keep public endpoint load low.
+* We have a limit of 800 results per query.
+
+**All these values can be overridden from the command line options. (run `bin/rdfunit -h` for the available options
 
 ### Available options
 ```console
