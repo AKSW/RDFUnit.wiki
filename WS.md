@@ -10,7 +10,7 @@ mvn clean install
 cd rdfunit-validate
 mvn jetty:run
 ```
-to deploy it in a server as war
+to deploy it in a server as war copy the `war` file from `rdfunit-validate/target/` folder after doing the following:
 ```
 # from root folder
 mvn -pl rdfunit-validate -am clean install package
@@ -20,4 +20,6 @@ mvn clean install
 cd rdfunit-validate
 mvn package
 ```
-copy the `war` file from `rdfunit-validate/target/` folder
+
+*Note*: The Web Service is not optimized at the moment for concurrent & sequential use.
+Every time we reload / regenerate all test cases for the given schemas
