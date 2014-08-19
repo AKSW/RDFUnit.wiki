@@ -9,13 +9,13 @@ $ mvn clean install
 ### Basic usage
 ```console
 # Simple call (Dereferencing or local file)
-$ bin/rdfunit -d <dataset-uri> -s <schema1,schema2,schema3,...>
+$ bin/rdfunit -d <dataset-uri> [-s <schema1,schema2,schema3,...>]
 
 # Simple call (Dereferencing when you want to keep the manual tests for a dataset)
-$ bin/rdfunit -d <dataset-uri> -u <source-URI> -s <schema1,schema2,schema3,...>
+$ bin/rdfunit -d <dataset-uri> -u <source-URI> [-s <schema1,schema2,schema3,...>]
 
 # Simple call (SPARQL)
-$ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...>
+$ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  [-s <schema1,schema2,schema3,...>]
 ```
 
 `-d <dataset-uri>` e.g.  http://dbpedia.org, http://example.com/data.ttl, /home/datasets/data.ttl <br/>
@@ -25,6 +25,7 @@ If no endpoint or `-u` option is given, RDFUnit assumes that the dataset uri is 
 `-s < schema1,schema2,schema3,...> ` e.g. foaf,skos,prov,http://my.ontology.com/ns/core<br/>
 schemas are also required for running an evaluation. You can use known prefixes, e.g. foaf or skos and RDFUnit automatically resolves the namespaces through the [LOV](http://lov.okfn.org) endpoint or the schemaDecl.csv file. **Note** that any entries on the file will override 
 the entries retrieved from LOV.
+When `-s` is missing, RDFUnit will try to identify all schemata auomatically. At the moment, automatic identification is limited to schemata described in `LOV` or `schemaDecl.csv`.
 
 `-u <source-URI>` e.g. http://example.com/data.ttl, /home/datasets/data.ttl<br/>
 when we want to test a dataset directly we can use the `bin/rdfunit -d <dataset-uri> -s <schemas>` option. However, when we have associated manual test cases for a dataset uri and the actual url is different or the dump is downloaded locally, `-u` overrides defines the actual location and `-d` is used for loading any associated manual test cases.
