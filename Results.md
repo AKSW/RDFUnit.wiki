@@ -1,7 +1,7 @@
 # Results / Execution Types
 
 At the moment, RDFUnit provides flexible execution option that deliver different types of results.
-The easiest way to see them is to try them out. Use `-r status|aggregate|rlog|extended`) from command line to enable them. 
+The easiest way to see them is to try them out. Use `-r status | aggregate | rlog | extended` (`aggregate` is the default) from command line to enable them. 
 
 ### StatusTestCaseResult
 
