@@ -15,7 +15,7 @@ $ bin/rdfunit -d <dataset-uri> [-s <schema1,schema2,schema3,...>]
 $ bin/rdfunit -d <dataset-uri> -u <source-URI> [-s <schema1,schema2,schema3,...>]
 
 # Simple call (SPARQL)
-$ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  [-s <schema1,schema2,schema3,...>]
+$ bin/rdfunit -d <dataset-uri> -e <endpoint>  [-g <graph1,graph2,...>]  [-s <schema1,schema2,schema3,...>]
 ```
 
 `-d <dataset-uri>` e.g.  http://dbpedia.org, http://example.com/data.ttl, /home/datasets/data.ttl <br/>
