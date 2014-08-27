@@ -1,8 +1,8 @@
 # RDFUnit as a Library
 
 RDFUnit is already integrated in different software stacks:
-* [DataID Validator](https://github.com/dbpedia/dataId/tree/master/validator)
-* [NLP2RDF Validator](https://github.com/NLP2RDF/software/tree/master/java-maven/implementation/validator)
+* [DataID Validator](https://github.com/dbpedia/dataId/tree/master/validator) ([demo](http://dataid.dbpedia.org/validator/), [sample data](https://github.com/dbpedia/dataId/tree/master/dataId_example_files))
+* [NLP2RDF Validator](https://github.com/NLP2RDF/software/tree/master/java-maven/implementation/validator) (demo, sample data)
 
 The easiest way to use RDFUnit for predefined configuration is through the [RDFUnitStaticWrapper](https://github.com/AKSW/RDFUnit/blob/master/rdfunit-validate/src/main/java/org/aksw/rdfunit/validate/wrappers/RDFUnitStaticWrapper.java).
 
