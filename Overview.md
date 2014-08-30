@@ -58,7 +58,6 @@ At the moment you can store your manually generated queries in the respective `M
 
 ### Get/create data quality test cases for schemas
 
-RDFUnit already resolves all schema prefixes with the LOV dataset and can automatically download and generate tests for all 361 LOV vocabularies.
-If your vocabulary you want to use is not there you can place it in the RDFUnitUtils.fillSchemaService() accordingly.
+
 
 
