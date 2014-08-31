@@ -6,7 +6,7 @@ RDFUnit uses a test-driven approach for testing RDF. For details on our methodol
 
 ### Basic usage
 
-See [RDFUnit from Command Line](CLI) for more options but the simplest setting is as follows:
+See [RDFUnit from Command Line](CLI) for (a lot more) more options but the simplest setting is as follows:
 
 ```console
 $ bin/rdfunit -d <local-or remote-location-URI>
