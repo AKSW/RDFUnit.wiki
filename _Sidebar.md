@@ -1,6 +1,7 @@
 ###RDFUnit
 * [Homepage](http://rdfunit.aksw.org)
 * [Brief Overview](Overview)
+  * [Patterns & Generators](Patterns-Generators)
 * [From Command Line](CLI)
 * [As Web Service](WS)
 * [Online Demo](http://databugger.aksw.org:8080/rdfunit/)
