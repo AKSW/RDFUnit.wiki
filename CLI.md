@@ -4,7 +4,9 @@
 ```console
 $ git clone https://github.com/AKSW/RDFUnit.git
 $ cd RDFUnit/
-$ mvn clean install
+# The following skips the compilation of the webdemo module which takes quite a while to compile
+$ mvn -pl rdfunit-validate -am clean install  
+# or just run $mvn clean install if you don't mind waiting
 ```
 ### Basic usage
 ```console
