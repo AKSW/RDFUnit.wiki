@@ -2,7 +2,29 @@ Welcome to the RDFUnit suite wiki!
 
 RDFUnit uses a test-driven approach for testing RDF. For details on our methodology take a look at our [homepage](http://rdfunit.aksw.org).
 
-Use the sidebar to navigate
+### Use the sidebar to navigate
+
+### Basic usage
+
+See [RDFUnit from Command Line](CLI) for more options but the simplest setting is as follows:
+
+```console
+$ bin/rdfunit -d <local-or remote-location-URI>
+```
+
+What RDFUnit will do is:
+
+1. Get statistics about all properties & classes in the dataset
+1. Get the namespaces out of them and try to dereference all that exist in (LOV)[http://lov.okfn.org]
+1. Run our `Test Generators` on the schemas and generate RDFUnit Test cases
+1. Run the RDFUnit test cases on the dataset
+
+You can also run:
+```console
+$ bin/rdfunit -d <dataset-uri> -s <schema1,schema2,schema3,...>
+```
+
+Where you define your own schemas and we pick up from step 3. You can also use prefixes directly (e.g. `-s foaf,skos`) we can get everything that is defined in (LOV)[http://lov.okfn.org].
 
 #####  Publications
 If you want to cite RDFUnit our main publication is 
