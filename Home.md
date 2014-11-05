@@ -3,7 +3,9 @@ Welcome to the RDFUnit suite wiki!
 RDFUnit uses a test-driven approach for testing RDF. For details on our methodology take a look at our [homepage](http://rdfunit.aksw.org).
 
 RDFUnit is implemented on top of the [Test-Driven Data Validation Ontology](rdfunit.aksw.org/ns/core#) and designed to read and produce RDF that complies to that ontology only.
-The main components that RDFUnit reads are TestCases (manual & automatic), TestSuites, [Patterns & TestAutoGenerators](https://github.com/AKSW/RDFUnit/wiki/Patterns-Generators). 
+The main components that RDFUnit reads are 
+[TestCases (manual & automatic), TestSuites](https://github.com/AKSW/RDFUnit/wiki/TestCases), 
+[Patterns & TestAutoGenerators](https://github.com/AKSW/RDFUnit/wiki/Patterns-Generators). 
 RDFUnit also strictly defines the results of a TestSuite execution along with [different levels of result granularity](https://github.com/AKSW/RDFUnit/wiki/Results).
 
 ### Basic usage
