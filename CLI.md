@@ -1,6 +1,7 @@
 # RDFUnit Command Line Interface
 
 ### Download & build RDFUnit
+The `bin/rdfunit script (basic usage) automatically builds the project when run for the first time so no need to build anything manually, nevertheless here's what you could do:
 ```console
 $ git clone https://github.com/AKSW/RDFUnit.git
 $ cd RDFUnit/
