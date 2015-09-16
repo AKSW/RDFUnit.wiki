@@ -10,6 +10,6 @@ The Generators are run on the constraint definitions and taking one constraint a
 
 In the case of RDFS/OWL, when we read a vocabulary or ontology, we run the respective generators that identify axioms such as rdfs:domain, rdfs:range, OWL cardinality, functionality & disjointness constraints and for each axiom they create a binding to a pattern and instantiate a test case.
 
-The approach is very flexible and can run on any type of constraints. As a proof of concept we also provide Test Generators for [Dublin Core Description Set Profiles](dublincore.org/documents/2008/03/31/dc-dsp/) and [IBM Resource (typed) Shapes](www.w3.org/Submission/2014/SUBM-shapes-20140211/).
+The approach is very flexible and can run on any type of constraints. As a proof of concept we also provide Test Generators for [Dublin Core Description Set Profiles](http://dublincore.org/documents/2008/03/31/dc-dsp/) and [IBM Resource (typed) Shapes](http://www.w3.org/Submission/2014/SUBM-shapes-20140211/).
 
 At the moment we load & run all generators on runtime which this gives us the advantage to merge all supported constraints on a single execution. This means that someone could check his RDFS/OWL compatibility along with  DSP or RS constraints.
