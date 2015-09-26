@@ -5,7 +5,11 @@ RDFUnit is already integrated in different software stacks:
 * [NLP2RDF Validator](https://github.com/NLP2RDF/software/tree/master/java-maven/implementation/validator) (demo, sample data)
 
 The easiest way to use RDFUnit for predefined configuration is through the [RDFUnitStaticWrapper](https://github.com/AKSW/RDFUnit/blob/master/rdfunit-validate/src/main/java/org/aksw/rdfunit/validate/wrappers/RDFUnitStaticWrapper.java).
+In the `rdfunit-examples` module there are a few running examples
 
-The Wrapper needs to be initialized on startup (e.g. [1](https://github.com/NLP2RDF/software/blob/master/java-maven/implementation/validator/src/main/java/org/nlp2rdf/implementation/validator/ValidateCLI.java#L35), [2](https://github.com/dbpedia/dataId/blob/master/validator/src/main/java/org/dbpedia/dataid/validator/DataIDValidatorWS.java#L30)) and afterwards call `RDFUnitStaticWrapper.validate()` as many times you want (e.g. [3](https://github.com/NLP2RDF/software/blob/master/java-maven/implementation/validator/src/main/java/org/nlp2rdf/implementation/validator/ValidateCLI.java#L35), [4](https://github.com/dbpedia/dataId/blob/master/validator/src/main/java/org/dbpedia/dataid/validator/DataIDValidatorWS.java#L94)).
-
-The `rdfunit-core` module is designed as a library that you can use for more advanced options and `rdfunit-validate` module defines more high level validation options.
+Modules:
+ * `rdfunit-core` provides the core RDFUnit functionality
+ * `rdfunit-manual-tests` contains community-provided tests cases that can be reused for specific ontologies / datasets. For example it provides SKOS tests, not defined in the SKOS rdfs definitions.
+ * `rdfunit-validate` is a wrapper module used to CLI support and a simple web service
+ * `rdfunit-junit` provides a custom RDFUnit-JUnit runner that can ease RDF unit testing 
+ * `rdfunit-webdemo` is the code used to create http://rdfunit.aksw.org/demo/
