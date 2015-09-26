@@ -1,10 +1,10 @@
 # Patterns
 
-As discussed in the [RDFUnit Overview](Overview) we take a pattern-based approach to easily instantiate test cases. The patterns are defined [as a Java resource](https://github.com/AKSW/RDFUnit/blob/master/rdfunit-core/src/main/resources/org/aksw/rdfunit/patterns.ttl) but one can easily override them by setting his own patterns (or extending the existing ones) by setting the [override file](https://github.com/AKSW/RDFUnit/blob/master/data/patterns.ttl.default).
+As discussed in the [RDFUnit Overview](Overview) we take a pattern-based approach to easily instantiate test cases. The patterns are defined [as a Java resource](https://github.com/AKSW/RDFUnit/blob/master/rdfunit-core/src/main/resources/org/aksw/rdfunit/configuration/patterns.ttl) but one can easily override them by setting his own patterns (or extending the existing ones) by setting the [override file](https://github.com/AKSW/RDFUnit/blob/master/data/patterns.ttl.default).
 
 # Test Generators
 
-The generators are actually SPARQL queries that are used to instantiate patterns. In a similar approach, Test Generators [are Java resources](https://github.com/AKSW/RDFUnit/blob/master/rdfunit-core/src/main/resources/org/aksw/rdfunit/) but can also be overriden in the '/data/' folder.
+The generators are actually SPARQL queries that are used to instantiate patterns. In a similar approach, Test Generators [are Java resources](https://github.com/AKSW/RDFUnit/blob/master/rdfunit-core/src/main/resources/org/aksw/rdfunit/configuration/) but can also be overriden in the '/data/' folder.
 
 The Generators are run on the constraint definitions and taking one constraint at a time, they create bindings to patterns.
 
