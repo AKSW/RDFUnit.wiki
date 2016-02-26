@@ -13,10 +13,22 @@ use `-r status` in CLI to enable. Reports just Success / Fail pre test case repo
 
 use `-r aggregate` (default) in CLI to enable. Extends `StatusTestCaseResult` and adds error counts and prevalence.
 
-### RlogTestCaseResult
+### Shacl
+
+use `-r shacl` in CLI to enable. Reports violations as defined in SHACL
+
+### Shacl - simplified
+
+use `-r shacl-lite` in CLI to enable. Reports violations as defined in SHACL but without additional error metadata such as sh:subject, sh:object and annotation variables.
+
+### extendedTestCaseResult (deprecated)
+
+use `-r extended` in CLI to enable. Extends `RlogTestCaseResult` and adds aditional annotations on each result.
+
+### RlogTestCaseResult (deprecated)
 
 use `-r rlog` in CLI to enable. Reports individual erroneous resources (can be many per test case).
 
-### extendedTestCaseResult
+### extendedTestCaseResult (deprecated)
 
 use `-r extended` in CLI to enable. Extends `RlogTestCaseResult` and adds aditional annotations on each result.
