@@ -21,10 +21,6 @@ use `-r shacl` in CLI to enable. Reports violations as defined in SHACL
 
 use `-r shacl-lite` in CLI to enable. Reports violations as defined in SHACL but without additional error metadata such as sh:subject, sh:object and annotation variables.
 
-### extendedTestCaseResult (deprecated)
-
-use `-r extended` in CLI to enable. Extends `RlogTestCaseResult` and adds aditional annotations on each result.
-
 ### RlogTestCaseResult (deprecated)
 
 use `-r rlog` in CLI to enable. Reports individual erroneous resources (can be many per test case).
