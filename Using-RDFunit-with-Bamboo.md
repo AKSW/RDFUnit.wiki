@@ -26,3 +26,4 @@ The rdfunit task produces an XML result file in `.../results/_data_.all.ttl.aggr
 
 This produces nice overviews about errors in your bamboo report.
 
+[[images/bamboo-integration.png]]
