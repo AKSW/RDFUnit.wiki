@@ -24,5 +24,5 @@ One specific problem is, how to create the list of used vocabularies for rdfunit
 The rdfunit task produces an XML result file in `.../results/_data_.all.ttl.aggregatedTestCaseResult.xml
 `. The JUnit parser task then just needs to parse this xml file by parsing the complete results directory `**/results/*.xml`.
 
-This produces nice overviews about errors in your bamboo report as show in this screen.
+This produces nice overviews about errors in your bamboo report.
 
