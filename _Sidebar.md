@@ -9,3 +9,5 @@
 * [As a Library](LIB)
   * [Maven repositories](Maven)
 * [Result / Execution Types](Results)
+* Continuous integration & RDFUnit
+  * [Bamboo](Using-RDFunit-with-Bamboo)
