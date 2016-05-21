@@ -10,4 +10,5 @@
   * [Maven repositories](Maven)
 * [Result / Execution Types](Results)
 * Continuous integration & RDFUnit
-  * [Bamboo](Using-RDFunit-with-Bamboo)
+  * [Bamboo (with XML)](Using-RDFunit-with-Bamboo)
+  * [Jenkins & others (with JUnit)](Using-RDFunit-with-JUnit)
