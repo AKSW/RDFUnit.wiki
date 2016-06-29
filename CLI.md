@@ -73,3 +73,23 @@ RDFUnit can load enriched schema test cases using the `-p` parameter
 # with use of enriched ontnology
 $ bin/rdfunit -d <dataset-uri> -e <endpoint>  -g <graph1,graph2,...>  -s <schema1,schema2,schema3,...> -p <enriched-schema-prefix>
 ```
+
+#Docker
+
+RDFUnit CLI is dockerizable!
+Here a basic Dockerfile:
+`FROM ubuntu`
+
+`RUN apt-get update && apt-get upgrade -yy && apt-get install git maven openjdk-8-jdk  -yy`
+
+`RUN git clone https://github.com/AKSW/RDFUnit.git && cd RDFUnit/ && mvn -pl rdfunit-validate -am clean install `
+
+`WORKDIR /RDFUnit`
+
+`ENTRYPOINT ["/RDFUnit/bin/rdfunit"]`
+
+Build it: docker build  -t yourname/rdfunit .
+Run it with rdfunit parameters: docker run -it --rm tboonx/rdfunit <params>
+E.g.: docker run -it --rm tboonx/rdfunit -d https://raw.githubusercontent.com/AKSW/amsl-on-ci/master/amsl.ttl -r aggregate
+
+We will provide a docker image on dockerhub: https://hub.docker.com/u/aksw/
