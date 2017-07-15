@@ -11,6 +11,9 @@ $ mvn -pl rdfunit-validate -am clean install
 ```
 ### Basic usage
 ```console
+# argument help to see all available options
+$ bin/rdfunit -h
+
 # Simple call (Dereferencing or local file)
 $ bin/rdfunit -d <dataset-uri> [-s <schema1,schema2,schema3,...>]
 
@@ -41,11 +44,7 @@ You can run RDFUnit directly on a SPARQL endpoint by defining the `-e` and (opti
 * We have a 5 seconds delay between queries to keep public endpoint load low.
 * We have a limit of 800 results per query.
 
-### Available options
-```console
-# argument help
-$ bin/rdfunit -h
-```
+
 
 ### Supported Schemas
 
