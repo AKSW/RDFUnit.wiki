@@ -11,7 +11,7 @@ TestSuite testSuite = new RDFUnitTestSuiteGenerator.Builder()
    .build().getTestSuite()
 ```
 
-this will generate all the necessary `TestCase`s for the schemas we provide and return a TestSuite. You can use OWL, SHACL, RS & DSP constraints here.
+this will generate all the necessary `TestCases` for the schemas we provide and return a TestSuite. You can use OWL, SHACL, RS & DSP constraints here.
 
 Then, you can use the `testSuite` with the static functions of `RDFUnitStaticValidator` and get back a `TestExecution` to see the results.
 
