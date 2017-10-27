@@ -1,8 +1,9 @@
 RDFUnit supports SHACL but not through the [Test-Generators & Patterns](Patterns-Generators) approach as it does for DSP and Resource Shapes.
 
-Whenever RDFUnit tries to read the provided constraints, it searches for SHACL constraints as well and executes them along with the other type of constraints it may find (OWL-CWA, Schema.org, DSP, RS). and reports all errors in the RDFUnit result ontology that has greatly inspired the SHACL ontology. 
+Whenever RDFUnit tries to read the provided constraints, it searches for SHACL constraints as well and executes them along with the other type of constraints it may find (OWL-CWA, Schema.org, DSP, RS). 
+RDFUnit reports all errors in the [Test-Driven Data Validation Ontology](http://rdfunit.aksw.org/ns/core#) -- that has greatly inspired the SHACL Validation Reporting vocabulary. 
 
-If you want to get the [results](Results) back with the SHACL violation Reporting vocabulary, use `-r shacl` in the command line.
+If you want to get the [results](Results) back with the exact SHACL violation Reporting vocabulary, use `-r shacl -o ttl` in the command line.
 
 RDFUnit has [very good coverage](https://github.com/AKSW/RDFUnit/issues/62) of SHACL-Core and SHACL-SPARQL.
 
