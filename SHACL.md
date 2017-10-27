@@ -11,5 +11,13 @@ You can also limit the execution in a specific graph (or a set of graphs)
 
 e.g. 
 ```
-$ bin/rdfunit -s <shacl-doc> -e http://ex.co/sparql -g http://ex.co/g1,http://ex.co/g2 -eu <endpoint-username> -ep <endpoint-password>
+$ bin/rdfunit -s <shacl-doc> -e http://ex.co/sparql \
+              -g http://ex.co/g1,http://ex.co/g2 \
+              -eu <endpoint-username> -ep <endpoint-password>
+```
+
+If you keep the shapes directly in your endpoint, RDFUnit can identify them automatically with e.g.
+```
+$ bin/rdfunit -g http://ex.co/g1,http://ex.co/g2 \
+              -eu <endpoint-username> -ep <endpoint-password>
 ```
