@@ -11,5 +11,5 @@ You can also limit the execution in a specific graph (or a set of graphs)
 
 e.g. 
 ```
-$ bin/rdfunit -s <shacl-constraint-document> -e http://example.com/sparql -g http://ex.com/g1,http://ex.com/g2 -eu <endpoint-username> -ep <endpoint-password>
+$ bin/rdfunit -s <shacl-doc> -e http://ex.co/sparql -g http://ex.co/g1,http://ex.co/g2 -eu <endpoint-username> -ep <endpoint-password>
 ```
