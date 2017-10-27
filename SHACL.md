@@ -1,4 +1,4 @@
-RDFUnit supports SHACL but not through the Test-Generators & Patterns approach as it does for DSP and Resource Shapes.
+RDFUnit supports SHACL but not through the [Test-Generators & Patterns](Patterns-Generators) approach as it does for DSP and Resource Shapes.
 
 Whenever RDFUnit tries to read the provided constraints, it searches for SHACL constraints as well and executes them along with the other type of constraints it may find (OWL-CWA, Schema.org, DSP, RS). and reports all errors in the RDFUnit result ontology that has greatly inspired the SHACL ontology. 
 
