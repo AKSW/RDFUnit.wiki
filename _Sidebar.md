@@ -3,6 +3,7 @@
 * [Brief Overview](Overview)
   * [Test Cases](TestCases)
   * [Patterns & Generators](Patterns-Generators)
+  * [SHACL](SHACL)
 * [From Command Line](CLI)
 * [As Web Service](WS)
 * [Online Demo](http://rdfunit.aksw.org/demo/)
