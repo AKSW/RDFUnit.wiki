@@ -12,19 +12,21 @@ You can also limit the execution in a specific graph (or a set of graphs). e.g.
 $ bin/rdfunit -s <shacl-doc> -e http://ex.co/sparql \
               -g http://ex.co/g1,http://ex.co/g2 \
               -eu <endpoint-username> -ep <endpoint-password>
+              [-r shacl -o ttl,html]
 ```
 If you keep the shapes directly in your endpoint, RDFUnit can identify them automatically with e.g.
 ```
 $ bin/rdfunit -g http://ex.co/g1,http://ex.co/g2 \
               -eu <endpoint-username> -ep <endpoint-password>
+              [-r shacl -o ttl,html]
 ```
 
 You can validate RDF files against SHACL definitions with
 ```
-$ bin/rdfunit -d <rdf-doc> -s <shacl-doc>
+$ bin/rdfunit -d <rdf-doc> -s <shacl-doc> [-r shacl -o ttl,html]
 ```
 or again if the SHACL constraints are inside the file use
 ```
-$ bin/rdfunit -d <rdf-doc>
+$ bin/rdfunit -d <rdf-doc> [-r shacl -o ttl,html]
 ```
 
