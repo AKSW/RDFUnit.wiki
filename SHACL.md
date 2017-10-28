@@ -15,19 +15,14 @@ $ bin/rdfunit -s <shacl-doc1,shacl-doc2> -e http://ex.co/sparql \
               -eu <endpoint-username> -ep <endpoint-password>
               [-r shacl -o ttl,html]
 ```
-If you keep the shapes directly in your endpoint, RDFUnit can identify them automatically with e.g.
-```
-$ bin/rdfunit -g http://ex.co/g1,http://ex.co/g2 \
-              -eu <endpoint-username> -ep <endpoint-password>
-              [-r shacl -o ttl,html]
-```
 
 You can validate RDF files against SHACL definitions with
 ```
 $ bin/rdfunit -d <rdf-doc> -s <shacl-doc1,shacl-doc2> [-r shacl -o ttl,html]
 ```
-or again if the SHACL constraints are inside the file use
+or, if the SHACL constraints are inside the file use (*this option cannot apply for SHACL with SPARQL endpoints*)
 ```
 $ bin/rdfunit -d <rdf-doc> [-r shacl -o ttl,html]
 ```
+
 
