@@ -17,10 +17,10 @@ Note that RDFUnit cannot yet load/discover SHACL constraints directly from the e
 
 By default, RDFUnit targets the `default` graph. Depending on the configuration of the endpoint, all graphs might be queried as well. Check your configuration to make sure.
 
-With the `-g` options you may optionally specify the graph or graphs that the RDFUnit will validate. This option will ignore the contents of all other graphs.
+With the `-g` options you may optionally specify the graph or graphs that the RDFUnit will validate. This option will ignore the contents of all the other graphs.
 If you want to validate the combination of the `default` graph together with other graphs, please consult your endpoint documentation to get the `IRI` of your default graph. e.g. for Stardog this is `<tag:stardog:api:context:default>`.
 
-## Delay between queries
+## Default delay between queries
 
 To avoid abuse of public SPARQL endpoint, RDFUnit has a default delay between queries, this also helps to keep the load of your endpoint down. 
 If you want to remove this delay use `-D 0` the time is in milliseconds
@@ -31,8 +31,8 @@ By default, there is no pagination in the results. If your endpoint has a limit 
 
 ## Limit for error sampling
 
-By default, there is no limit defined in the results you request. When you use the `aggregated` or `status` execution type, limit has no effect since every query returns only one results. For `shacl` or `shacl-lite` you can specify limit to force the endpoint to return a maximum of `X` violations per constraint. 
+By default, there is no limit defined in the results you request. When you use the `aggregated` or `status` execution type, `limit` has no effect since every query returns only one results. For `shacl` or `shacl-lite` you can specify `limit` to force the endpoint to return a maximum of `X` violations per constraint. 
 Besides reducing the load on the server, this option can be used to return **error samples per constraint**. 
-This is very useful for large datasets where the same constraint can have thousand or millions of violation instances.
+This is very useful for large datasets where the same constraint can have thousands or millions of violation instances.
 
 
