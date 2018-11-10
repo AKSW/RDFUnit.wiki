@@ -2,10 +2,16 @@ The architecture of RDFUnit decouples the test case generation from the test exe
 
 The overview of the command line options, inlcuding SPARQL endpoints, is available on the [CLI wiki page](https://github.com/AKSW/RDFUnit/wiki/CLI). This page is to give a better overview of the different options that can be tweaked to give better results and/or performance.
 
-## Missing schemas
+## Schemas
 
+### Missing schemas
 Some constraints need to have the schema in the dataset to e.g. traverse the type hierarchy. When you validate in-memory datasets, RDFUnit loads the schema to avoid this problem. However, this is not possible in an immutable dataset such as an Endpoint. **Make sure** you keep the relevant schemas together with the data or in a named graph.
 If this is not the case, you might get some false-negatives.
+
+### Auto-schema discovery
+
+Automated schema discovery is also available in SPARQL endpoints. This will create some load when RDFUnit profiles the endpoint but should be quick.
+Note that RDFUnit cannot yet load/discover SHACL constraints directly from the endpoint. SHACL constraints need to be passed with the `-s` command option
 
 ## Targeting specific graphs
 
