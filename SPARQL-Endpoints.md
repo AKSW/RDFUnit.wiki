@@ -2,6 +2,11 @@ The architecture of RDFUnit decouples the test case generation from the test exe
 
 The overview of the command line options, inlcuding SPARQL endpoints, is available on the [CLI wiki page](https://github.com/AKSW/RDFUnit/wiki/CLI). This page is to give a better overview of the different options that can be tweaked to give better results and/or performance.
 
+## Missing schemas
+
+Some constraints need to have the schema in the dataset to e.g. traverse the type hierarchy. When you validate in-memory datasets, RDFUnit loads the schema to avoid this problem. However, this is not possible in an immutable dataset such as an Endpoint. **Make sure** you keep the relevant schemas together with the data or in a named graph.
+If this is not the case, you might get some false-negatives.
+
 ## Targeting specific graphs
 
 By default, RDFUnit targets the `default` graph. Depending on the configuration of the endpoint, all graphs might be queried as well. Check your configuration to make sure.
@@ -18,7 +23,10 @@ If you want to remove this delay use `-D 0` the time is in milliseconds
 
 By default, there is no pagination in the results. If your endpoint has a limit in the results it can return in a single query, use e.g. `-P 1000`. This breaks the results in chunks of 1000 and internally assembles the results together
 
-## Limit
+## Limit for error sampling
 
 By default, there is no limit defined in the results you request. When you use the `aggregated` or `status` execution type, limit has no effect since every query returns only one results. For `shacl` or `shacl-lite` you can specify limit to force the endpoint to return a maximum of `X` violations per constraint. 
 Besides reducing the load on the server, this option can be used to return **error samples per constraint**. 
+This is very useful for large datasets where the same constraint can have thousand or millions of violation instances.
+
+
