@@ -1,0 +1,24 @@
+The architecture of RDFUnit decouples the test case generation from the test execution. This makes it possible to target the same tests in different data sources and SPARQL endpoints are one of them.
+
+The overview of the command line options, inlcuding SPARQL endpoints, is available on the [CLI wiki page](https://github.com/AKSW/RDFUnit/wiki/CLI). This page is to give a better overview of the different options that can be tweaked to give better results and/or performance.
+
+## Targeting specific graphs
+
+By default, RDFUnit targets the `default` graph. Depending on the configuration of the endpoint, all graphs might be queried as well. Check your configuration to make sure.
+
+With the `-g` options you may optionally specify the graph or graphs that the RDFUnit will validate. This option will ignore the contents of all other graphs.
+If you want to validate the combination of the `default` graph together with other graphs, please consult your endpoint documentation to get the `IRI` of your default graph. e.g. for Stardog this is `<tag:stardog:api:context:default>`.
+
+## Delay between queries
+
+To avoid abuse of public SPARQL endpoint, RDFUnit has a default delay between queries, this also helps to keep the load of your endpoint down. 
+If you want to remove this delay use `-D 0` the time is in milliseconds
+
+## Pagination
+
+By default, there is no pagination in the results. If your endpoint has a limit in the results it can return in a single query, use e.g. `-P 1000`. This breaks the results in chunks of 1000 and internally assembles the results together
+
+## Limit
+
+By default, there is no limit defined in the results you request. When you use the `aggregated` or `status` execution type, limit has no effect since every query returns only one results. For `shacl` or `shacl-lite` you can specify limit to force the endpoint to return a maximum of `X` violations per constraint. 
+Besides reducing the load on the server, this option can be used to return **error samples per constraint**. 
