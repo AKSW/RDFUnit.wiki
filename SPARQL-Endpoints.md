@@ -37,5 +37,5 @@ By default, there is no pagination in the results. If your endpoint has a limit 
 
 ## Default cache
 
-By default, RDFUnit creates a file cache when you validate SPARLQ endpoints. This speed ups concequtve validations assuming the data in the endpoint remain static or change very infrequently. If this is not your case, plase disable caching by adding `-T 0` to disable it or `-T xx` to keeping a query cache fow `xx` miliseconds. 
+By default, RDFUnit creates a file cache when you validate SPARQL endpoints. This speed-ups consecutive validations assuming the data in the endpoint remain static or change very infrequently. If this is not your case, please disable caching by adding `-T 0` to disable it or `-T xx` to keeping a query cache fow `xx` miliseconds. 
 
