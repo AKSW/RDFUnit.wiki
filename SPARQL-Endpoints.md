@@ -35,3 +35,7 @@ This is very useful for large datasets where the same constraint can have thousa
 
 By default, there is no pagination in the results. If your endpoint has a limit in the results it can return in a single query, use e.g. `-P 1000`. This breaks the results in chunks of 1000 and internally assembles the results together. AS with limit, this option is relevant only when you use the `shacl` or `shacl-lite` execution option.
 
+## Default cache
+
+By default, RDFUnit creates a file cache when you validate SPARLQ endpoints. This speed ups concequtve validations assuming the data in the endpoint remain static or change very infrequently. If this is not your case, plase disable caching by adding `-T 0` to disable it or `-T xx` to keeping a query cache fow `xx` miliseconds. 
+
