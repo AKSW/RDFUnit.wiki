@@ -25,14 +25,13 @@ If you want to validate the combination of the `default` graph together with oth
 To avoid abuse of public SPARQL endpoint, RDFUnit has a default delay between queries, this also helps to keep the load of your endpoint down. 
 If you want to remove this delay use `-D 0` the time is in milliseconds
 
-## Pagination
-
-By default, there is no pagination in the results. If your endpoint has a limit in the results it can return in a single query, use e.g. `-P 1000`. This breaks the results in chunks of 1000 and internally assembles the results together
-
 ## Limit for error sampling
 
 By default, there is no limit defined in the results you request. When you use the `aggregated` or `status` execution type, `limit` has no effect since every query returns only one results. For `shacl` or `shacl-lite` you can specify `limit` to force the endpoint to return a maximum of `X` violations per constraint. 
 Besides reducing the load on the server, this option can be used to return **error samples per constraint**. 
 This is very useful for large datasets where the same constraint can have thousands or millions of violation instances.
 
+## Pagination
+
+By default, there is no pagination in the results. If your endpoint has a limit in the results it can return in a single query, use e.g. `-P 1000`. This breaks the results in chunks of 1000 and internally assembles the results together. AS with limit, this option is relevant only when you use the `shacl` or `shacl-lite` execution option.
 
