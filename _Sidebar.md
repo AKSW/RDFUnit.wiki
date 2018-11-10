@@ -5,6 +5,7 @@
   * [Patterns & Generators](Patterns-Generators)
   * [SHACL](SHACL)
 * [From Command Line](CLI)
+* [Validating SPARQL Endpoints](SPARQL-Endpoints)
 * [As Web Service](WS)
 * [Online Demo](http://rdfunit.aksw.org/demo/)
 * [As a Library](LIB)
